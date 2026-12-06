@@ -1,0 +1,21 @@
+{
+  "name": "apk-signer",
+  "version": "1.0.0",
+  "description": "Signs Android APKs with schemes",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "node-forge": "^1.4.0"
+  }
+}
